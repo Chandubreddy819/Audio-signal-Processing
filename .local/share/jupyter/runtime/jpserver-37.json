@@ -1,0 +1,13 @@
+{
+  "base_url": "/user/aplab10/",
+  "hostname": "0.0.0.0",
+  "password": false,
+  "pid": 37,
+  "port": 8888,
+  "root_dir": "/home/aplab10",
+  "secure": false,
+  "sock": "",
+  "token": "",
+  "url": "http://6d5a81d4ac85:8888/user/aplab10/",
+  "version": "1.19.1"
+}
